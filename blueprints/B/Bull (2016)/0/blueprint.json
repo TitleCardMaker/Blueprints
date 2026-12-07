@@ -1,0 +1,39 @@
+{
+  "series": {
+    "font_id": 0,
+    "card_type": "overline",
+    "extra_keys": [
+      "line_color",
+      "line_width",
+      "episode_text_color",
+      "episode_text_font_size",
+      "separator"
+    ],
+    "extra_values": [
+      "#C8102E",
+      "10",
+      "#E63946",
+      "0.95",
+      "\u2022"
+    ]
+  },
+  "fonts": [
+    {
+      "name": "Bull",
+      "color": "#FFFFFF",
+      "file": "BankGothic-Medium.ttf",
+      "size": 1.1,
+      "stroke_width": 1.0,
+      "title_case": "upper",
+      "vertical_shift": 14
+    }
+  ],
+  "creator": "ignore1616",
+  "description": [
+    "Overline card using sharp Bank Gothic Medium in stark white with a surgical courtroom crimson rule matching Bull's trial-science title branding."
+  ],
+  "previews": [
+    "preview0.jpg"
+  ],
+  "created": "2026-12-07T20:47:26"
+}
