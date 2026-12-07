@@ -7,7 +7,7 @@ Blueprints for importing premade Series configurations into TitleCardMaker.
 
 ## Blueprints
 
-There are currently `969` Blueprints available for `768` Series, submitted by `71` Creators.
+There are currently `973` Blueprints available for `771` Series, submitted by `71` Creators.
 
 Series with the most Blueprints:
 | Series | Blueprints |
@@ -21,7 +21,7 @@ Series with the most Blueprints:
 Creators with the most Blueprint Submissions:
 | Username | Blueprints |
 | :---: | :--- |
-| CollinHeist | 321 |
+| CollinHeist | 322 |
 | Reicha7 | 263 |
 | Azuravian | 40 |
 | MrSaiclops | 36 |
@@ -49,6 +49,7 @@ Creators with the most Blueprint Submissions:
 | Archigos | 5 |
 | Supremicus | 5 |
 | DBKrishnan | 4 |
+| ignore1616 | 4 |
 | Pekempy | 4 |
 | Dragonsys | 3 |
 | Starpc | 3 |
@@ -84,7 +85,6 @@ Creators with the most Blueprint Submissions:
 | barberc-byte | 1 |
 | hbooo | 1 |
 | barberq | 1 |
-| ignore1616 | 1 |
 | oudude07 | 1 |
 | polklabs | 1 |
 | Kalel-Scott | 1 |

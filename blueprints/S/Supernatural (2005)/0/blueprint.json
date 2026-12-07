@@ -1,0 +1,47 @@
+{
+  "series": {
+    "font_id": 0,
+    "card_type": "Supremicus/DawnTitleCard",
+    "extra_keys": [
+      "h_align",
+      "episode_text_color",
+      "separator",
+      "separator_image_height",
+      "separator_image_padding",
+      "separator_image_use_stroke",
+      "omit_gradient",
+      "stroke_color"
+    ],
+    "extra_values": [
+      "center",
+      "#C9D6DF",
+      "pentagram.png",
+      "82",
+      "16",
+      "False",
+      "False",
+      "#05070A"
+    ],
+    "source_files": [
+      "pentagram.png"
+    ]
+  },
+  "fonts": [
+    {
+      "name": "Supernatural",
+      "color": "#E8EEF2",
+      "file": "Supernatural_Knight.ttf",
+      "size": 1.25,
+      "stroke_width": 1.4,
+      "title_case": "upper"
+    }
+  ],
+  "description": [
+    "DawnTitleCard using the signature Supernatural Knight typeface in eerie silver-white (#E8EEF2) separated by an anti-possession pentagram sigil (pentagram.png)."
+  ],
+  "creator": "ignore1616",
+  "previews": [
+    "preview0.jpg"
+  ],
+  "created": "2026-12-07T20:44:19"
+}

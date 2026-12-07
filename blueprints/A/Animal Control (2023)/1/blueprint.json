@@ -1,0 +1,36 @@
+{
+  "series": {
+    "font_id": 0,
+    "card_type": "tinted frame",
+    "template_ids": [],
+    "source_files": [],
+    "extra_keys": [
+      "frame_color",
+      "top_element",
+      "bottom_element"
+    ],
+    "extra_values": [
+      "rgb(211,97,84)",
+      "index",
+      "title"
+    ]
+  },
+  "fonts": [
+    {
+      "name": "Animal Control",
+      "color": "rgb(235, 212, 168)",
+      "file": "Novecento slab wide UltraBold.ttf",
+      "size": 1.2,
+      "title_case": "upper",
+      "vertical_shift": -15
+    }
+  ],
+  "creator": "CollinHeist",
+  "description": [
+    "Tinted Frame card with a custom Font, and title/frame colors adjusted to match the Series logo."
+  ],
+  "previews": [
+    "preview0.jpg"
+  ],
+  "created": "2026-12-07T20:59:25"
+}
