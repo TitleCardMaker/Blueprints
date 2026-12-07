@@ -1,0 +1,35 @@
+{
+  "series": {
+    "font_id": 0,
+    "card_type": "standard",
+    "extra_keys": [
+      "episode_text_color",
+      "separator",
+      "stroke_color"
+    ],
+    "extra_values": [
+      "#FFFFFF",
+      "\u2022",
+      "#0A0A0A"
+    ]
+  },
+  "fonts": [
+    {
+      "name": "Entourage",
+      "color": "#F5C518",
+      "file": "Helvetica-Bold-Font.ttf",
+      "kerning": -2.0,
+      "size": 1.15,
+      "stroke_width": 1.1,
+      "title_case": "upper"
+    }
+  ],
+  "description": [
+    "Standard card using tightly-tracked Helvetica Bold in Sunset Strip neon-gold (#F5C518) with stark white episode text inspired by the HBO opening credits."
+  ],
+  "creator": "ignore1616",
+  "previews": [
+    "preview0.jpg"
+  ],
+  "created": "2026-12-07T20:40:24"
+}
